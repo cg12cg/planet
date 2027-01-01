@@ -4,11 +4,35 @@
 
 把一段剧本拆成镜头，为角色挑选参考图，再用本机 ComfyUI 生成画面。行星把这些步骤放进同一个 Windows 工作台。
 
-**[↓ 下载 v1.5.0 · Windows x64](https://github.com/cg12cg/planet/releases/download/v1.5.0/Planet-1.5.0-Windows-x64.zip)**　·　[版本记录与校验信息](https://github.com/cg12cg/planet/releases)　·　[作者主页](https://github.com/cg12cg)
+**[↓ 下载 v1.6.0 · Windows x64](https://github.com/cg12cg/planet/releases/download/v1.6.0/Planet-1.6.0-Windows-x64.zip)**　·　[版本记录与校验信息](https://github.com/cg12cg/planet/releases)　·　[作者主页](https://github.com/cg12cg)
 
 ![创作工作台，左侧可拖动参数区，右侧预览与作品条](screenshots/studio.png)
 
+## v1.6.0 · 从工作流到作品
+
+在「最近作品」点击 **同步作品顺序**，缩略图和视频连播就会跟随本项目的作品库排序。当前预览会保留。可在自定义工作区关闭联动。
+
+### 批量整理素材
+
+滚动时只渲染可见区域和附近几行。开启批量选择后，用 Shift 连选，可收藏、隐藏、移入项目或送到画布。改名仅更改显示名称，保留磁盘文件路径。
+
+![批量管理](screenshots/batch.png)
+
+### 保存创作约定
+
+把世界观、角色特征和镜头偏好分别记在项目里。开启记忆后，这些内容会随对话发送给选定的模型。参考图分析需要支持图片输入的模型。角色三视图会分别提交正面、侧面、背面三个任务，使用付费服务前请确认费用。
+
+![项目记忆](screenshots/memory.png)
+
+### 自定义工作区
+
+切换左右布局、调整密度和面板宽度，保存常用组合。模型中心支持检测本地 ComfyUI 和兼容接口的模型列表，可自行开启启动检测。
+
+![自定义工作区](screenshots/workspace.png)
+
 ## 在一张画布上构思镜头
+
+用小地图快速定位节点。把提示词、参数、条件和生成节点连起来，保存为模板，确认后按依赖顺序执行。
 
 把参考图和文字便签连接起来，选中目标节点，直接生成图片或视频。拖动空白框选节点，按 Shift 多选，Ctrl+G 分组，使用中键平移。复制、粘贴和撤销都可以用熟悉的快捷键。
 
@@ -74,11 +98,11 @@
 
 ![外观设置与主题预览](screenshots/look.png)
 
-以上为行星 v1.5.0 在示例项目「星海来信」中的运行截图，插画仅用于演示。
+以上为行星 v1.6.0 在示例项目「星海来信」中的运行截图，插画仅用于演示。
 
 ## 首次启动
 
-1. 在 Windows x64 上完整解压 **Planet-1.5.0-Windows-x64.zip**，打开 Planet 文件夹中的 **行星.exe**。需要 .NET Framework 4.8 和 Edge WebView2 Runtime。发行包未签名。
+1. 在 Windows x64 上完整解压 **Planet-1.6.0-Windows-x64.zip**，打开 Planet 文件夹中的 **行星.exe**。需要 .NET Framework 4.8 和 Edge WebView2 Runtime。发行包未签名。
 2. 在设置中连接本机 ComfyUI，默认地址为 http://127.0.0.1:8188 。模型、工作流与插件请按需安装。视频抽帧需要 FFmpeg。
 3. 在「模型 API」添加自己的服务。DeepSeek V4 Pro 预设用于文本对话。图片和视频理解需要相应的多模态模型。云服务可能收费，HTTP 会明文传输密钥和内容，建议优先使用 HTTPS。
 
