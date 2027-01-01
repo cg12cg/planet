@@ -4,11 +4,27 @@
 
 把一段剧本拆成镜头，为角色挑选参考图，再用本机 ComfyUI 生成画面。行星把这些步骤放进同一个 Windows 工作台。
 
-**[↓ 下载 v1.7.0 · Windows x64](https://github.com/cg12cg/planet/releases/download/v1.7.0/Planet-1.7.0-Windows-x64.zip)**　·　[版本记录与校验信息](https://github.com/cg12cg/planet/releases)　·　[作者主页](https://github.com/cg12cg)
+**[↓ 下载 v1.8.0 · Windows x64](https://github.com/cg12cg/planet/releases/download/v1.8.0/Planet-1.8.0-Windows-x64.zip)**　·　[版本记录与校验信息](https://github.com/cg12cg/planet/releases)　·　[作者主页](https://github.com/cg12cg)
 
 ![创作工作台，左侧可拖动参数区，右侧预览与作品条](screenshots/studio.png)
 
-## v1.7.0 · MiniMax H3 创作中心
+## v1.8.0 · 把常用工具放在手边
+
+打开左下角 **更多 → 自定义侧栏**，拖动入口调整顺序，右键固定或移除。默认显示 9 项，固定上限可以在 3 到 16 之间调整。窗口变小时，多出的入口自动收到「更多」。设置始终在底部。
+
+![分组与侧栏设置](screenshots/sidebar.png)
+
+选择图标和文字、仅图标或悬停展开。可以新建和重命名分组，拖动菜单跨组移动。不同工作区分别保留自己的排列、分组和最近使用记录。
+
+![更多菜单与最近记录](screenshots/more.png)
+
+按 **Ctrl + K** 查找全部功能，回车打开首项。删除分组前，行星会说明菜单将移到哪里。提示、输入与确认框跟随界面主题。
+
+![分组确认对话框](screenshots/notice.png)
+
+此版还包含 v1.7.1 的作品库优化。滚动时复用卡片，停下后再读取视频封面，已生成的封面和时长会缓存在本机。
+
+## MiniMax H3 创作中心
 
 从画面描述到成片预览，在同一页选择文生视频、图生视频、首尾帧、多参考或视频参考。给每个镜头单独写描述、选时长，再逐条或批量提交。示例中的帆船来自本机 H3 实际生成的短片。
 
@@ -116,11 +132,11 @@
 
 ![外观设置与主题预览](screenshots/look.png)
 
-以上为行星 v1.7.0 的运行截图，使用示例项目与测试素材。
+以上为行星 v1.8.0 的运行截图，使用示例项目与测试素材。
 
 ## 首次启动
 
-1. 在 Windows x64 上完整解压 **Planet-1.7.0-Windows-x64.zip**，打开 Planet 文件夹中的 **行星.exe**。需要 .NET Framework 4.8 和 Edge WebView2 Runtime。发行包未签名。
+1. 在 Windows x64 上完整解压 **Planet-1.8.0-Windows-x64.zip**，打开 Planet 文件夹中的 **行星.exe**。需要 .NET Framework 4.8 和 Edge WebView2 Runtime。发行包未签名。
 2. 在设置中连接本机 ComfyUI，默认地址为 http://127.0.0.1:8188 。模型、工作流与插件请按需安装。视频抽帧需要 FFmpeg。
 3. 在「模型 API」添加自己的服务。DeepSeek V4 Pro 预设用于文本对话。图片和视频理解需要相应的多模态模型。云服务可能收费，HTTP 会明文传输密钥和内容，建议优先使用 HTTPS。
 
