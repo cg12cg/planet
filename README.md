@@ -4,11 +4,29 @@
 
 把一段剧本拆成镜头，为角色挑选参考图，再用本机 ComfyUI 生成画面。行星把这些步骤放进同一个 Windows 工作台。
 
-**[↓ 下载 v1.6.0 · Windows x64](https://github.com/cg12cg/planet/releases/download/v1.6.0/Planet-1.6.0-Windows-x64.zip)**　·　[版本记录与校验信息](https://github.com/cg12cg/planet/releases)　·　[作者主页](https://github.com/cg12cg)
+**[↓ 下载 v1.7.0 · Windows x64](https://github.com/cg12cg/planet/releases/download/v1.7.0/Planet-1.7.0-Windows-x64.zip)**　·　[版本记录与校验信息](https://github.com/cg12cg/planet/releases)　·　[作者主页](https://github.com/cg12cg)
 
 ![创作工作台，左侧可拖动参数区，右侧预览与作品条](screenshots/studio.png)
 
-## v1.6.0 · 从工作流到作品
+## v1.7.0 · MiniMax H3 创作中心
+
+从画面描述到成片预览，在同一页选择文生视频、图生视频、首尾帧、多参考或视频参考。给每个镜头单独写描述、选时长，再逐条或批量提交。示例中的帆船来自本机 H3 实际生成的短片。
+
+![MiniMax H3 创作中心](screenshots/hthree.png)
+
+- 选择本地 Skill 与对话接口润色镜头，可绑定角色和作品库素材。
+- 设置 4、8、12 或 20 步采样，选择 LoRA、同步音频、SageAttention 和 2 倍插值放大。二采和残影优化通过原生工作流打开。
+- 本机验证了文生视频和 FP8 SageAttention。模型、Skill、工作流和第三方节点需单独安装，具体支持取决于本机硬件与依赖。
+
+### 右键管理镜头和项目资源
+
+右键可以复制镜头、编辑角色、删除资产或移除任务记录。作品文件的删除会单独确认。外部工作流可隐藏，模型权重保留在原目录。
+
+![H3 镜头菜单](screenshots/shotmenu.png)
+
+![分镜右键菜单](screenshots/storymenu.png)
+
+## 从工作流到作品
 
 在「最近作品」点击 **同步作品顺序**，缩略图和视频连播就会跟随本项目的作品库排序。当前预览会保留。可在自定义工作区关闭联动。
 
@@ -98,11 +116,11 @@
 
 ![外观设置与主题预览](screenshots/look.png)
 
-以上为行星 v1.6.0 在示例项目「星海来信」中的运行截图，插画仅用于演示。
+以上为行星 v1.7.0 的运行截图，使用示例项目与测试素材。
 
 ## 首次启动
 
-1. 在 Windows x64 上完整解压 **Planet-1.6.0-Windows-x64.zip**，打开 Planet 文件夹中的 **行星.exe**。需要 .NET Framework 4.8 和 Edge WebView2 Runtime。发行包未签名。
+1. 在 Windows x64 上完整解压 **Planet-1.7.0-Windows-x64.zip**，打开 Planet 文件夹中的 **行星.exe**。需要 .NET Framework 4.8 和 Edge WebView2 Runtime。发行包未签名。
 2. 在设置中连接本机 ComfyUI，默认地址为 http://127.0.0.1:8188 。模型、工作流与插件请按需安装。视频抽帧需要 FFmpeg。
 3. 在「模型 API」添加自己的服务。DeepSeek V4 Pro 预设用于文本对话。图片和视频理解需要相应的多模态模型。云服务可能收费，HTTP 会明文传输密钥和内容，建议优先使用 HTTPS。
 
